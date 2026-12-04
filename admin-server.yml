@@ -7,6 +7,9 @@ spring:
     activate:
       on-profile: docker
 eureka:
+  instance:
+    prefer-ip-address: false
+    hostname: customers-service.new-msa-demo.svc.cluster.local
   client:
     serviceUrl:
       defaultZone: http://discovery-server:8761/eureka/
